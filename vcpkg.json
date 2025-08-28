@@ -1,0 +1,7 @@
+{
+  "name": "timber",
+  "version-string": "1.0.0",
+  "description": "A lightweight C++ logging library inspired by Android Timber",
+  "homepage": "https://github.com/yourname/timber-cpp",
+  "license": "MIT"
+}
